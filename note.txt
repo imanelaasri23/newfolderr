@@ -3,3 +3,5 @@ Ce qui n’est pas possible, c’est d’y accéder depuis une sous-classe
 
 si on super classe Perso et une souclasse paysan et ya methode frapper dans paysan pas dans perso pour appeler la fct frapper sur un personnage il faut faire instanceof
 if(c1 instanceof Archer){ ((Archer) c1).combattre(c2);}
+
+mes notes
